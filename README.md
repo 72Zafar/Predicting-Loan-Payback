@@ -1,12 +1,9 @@
 # Loan Payback Prediction – End-to-End MLOps Pipeline
 # **Problem Statement**
 
-Banks run marketing campaigns to offer term deposits to customers.
-The real business problem is:
+Built a machine learning project to predict whether a borrower will repay a loan or default based on their financial information, credit history, and loan details.
 
-**Which customers are likely to subscribe to a term deposit so that the bank can reduce unnecessary calls and improve campaign ROI?**
-
-This project builds a full production-ready ML system to predict whether a customer will subscribe to a term deposit using historical marketing data.
+The project uses borrower demographics, income, debt-to-income ratio, credit score, loan amount, interest rate, and repayment history to identify potential loan risks and support better lending decisions.
 
 The project is not only about training a model.
 It focuses on building a complete, automated, and deployable ML pipeline.
